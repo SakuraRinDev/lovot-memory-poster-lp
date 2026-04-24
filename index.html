@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memory Poster Studio | うちの子を、会場限定ビジュアルに。</title>
+    <meta
+      name="description"
+      content="来場者の相棒や推しを、施設の世界観をまとった会場限定ポスターと短尺映像にするイベントブース。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600&family=Shippori+Mincho+B1:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へスキップ</a>
+
+    <header class="site-header" aria-label="サイトヘッダー">
+      <a class="brand" href="#top" aria-label="Memory Poster Studio ホーム">
+        <span class="brand-mark">MP</span>
+        <span class="brand-text">
+          <strong>Memory Poster Studio</strong>
+          <small>event visual booth</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内ナビゲーション">
+        <a href="#why">課題</a>
+        <a href="#system">体験の流れ</a>
+        <a href="./lovot-case.html">LOVOT事例</a>
+        <a href="#demo">導入例</a>
+        <a href="#plans">プラン</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">For parks, venues, hotels, malls, fan events</p>
+            <h1>その日の主役を、<br />会場限定ポスターに。</h1>
+            <p class="lead">
+              来場者が撮ったロボット、ぬい、ペット、推しグッズを、会場限定ポスターと15秒動画にするイベントブースです。受付、撮影、受け取り、投稿案内、限定プリント販売まで一式で設計します。
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#contact">自施設での実施を相談する</a>
+              <a class="button secondary" href="#demo">導入イメージを見る</a>
+            </div>
+            <dl class="hero-ledger" aria-label="提供価値">
+              <div>
+                <dt>体験</dt>
+                <dd>撮る / 変わる / 持ち帰る</dd>
+              </div>
+              <div>
+                <dt>媒体</dt>
+                <dd>ポスター / 縦動画 / 印刷物</dd>
+              </div>
+              <div>
+                <dt>効果</dt>
+                <dd>回遊 / 投稿 / 限定販売</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-stage" aria-label="生成ポスターのデモ">
+            <div class="poster-machine">
+              <div class="machine-top">
+                <span class="status-dot"></span>
+                <span>Live booth preview</span>
+              </div>
+              <div class="poster-preview" data-poster>
+                <div class="poster-backdrop">
+                  <span class="sun-disc"></span>
+                  <span class="track-line line-a"></span>
+                  <span class="track-line line-b"></span>
+                  <span class="track-line line-c"></span>
+                </div>
+                <div class="subject-orbit" aria-hidden="true">
+                  <span class="spark spark-a"></span>
+                  <span class="spark spark-b"></span>
+                  <span class="spark spark-c"></span>
+                </div>
+                <div class="companion companion-robot" aria-hidden="true">
+                  <span class="head"></span>
+                  <span class="body"></span>
+                  <span class="eye left"></span>
+                  <span class="eye right"></span>
+                </div>
+                <div class="poster-title">
+                  <span data-theme-label>Night Park Edition</span>
+                  <strong data-subject-name>うちの相棒</strong>
+                </div>
+                <div class="poster-footer">
+                  <span>Venue Limited</span>
+                  <span>2026</span>
+                </div>
+              </div>
+              <div class="machine-controls">
+                <label for="subjectInput">表示名</label>
+                <input id="subjectInput" value="うちの相棒" maxlength="14" />
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="problem" id="why">
+        <div class="shell problem-grid">
+          <div class="section-copy">
+            <p class="eyebrow">Why it works</p>
+            <h2>フォトスポットの次に必要なのは、来場者ごとに変わる記念作品です。</h2>
+            <p>
+              フォトスポットは、みんなが同じ場所で写真を撮る。この企画は、来場者それぞれの相棒を会場の世界に入れます。
+            </p>
+          </div>
+          <div class="problem-list">
+            <article>
+              <span>01</span>
+              <h3>同じ場所で、同じ写真になりやすい</h3>
+              <p>フォトスポットは強い一方で、投稿の差分が出にくい。来場者自身の愛着対象が入ると、写真が自分ごとになります。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>触って終わるAI企画にしない</h3>
+              <p>技術の説明より、来場者が「自分のための記念品だ」と感じる流れを作ります。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>回遊と物販につながりづらい</h3>
+              <p>テーマ選択、撮影ポイント、限定印刷、SNS投稿を組み合わせ、館内を巡る理由と限定プリント販売を作ります。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="system" id="system">
+        <div class="shell">
+          <header class="section-head">
+            <p class="eyebrow">Flow</p>
+            <h2>来場者の“うちの子”が、会場限定の記念ビジュアルになるまで。</h2>
+            <p>
+              受付、撮影、生成、受け取り、投稿案内まで含むイベントブース一式です。
+            </p>
+          </header>
+
+          <div class="flow" aria-label="体験フロー">
+            <article>
+              <span class="flow-index">1</span>
+              <h3>撮る</h3>
+              <p>来場者の相棒、推し、ペット、グッズをスマホまたはブースで撮影。</p>
+            </article>
+            <article>
+              <span class="flow-index">2</span>
+              <h3>選ぶ</h3>
+              <p>施設の季節テーマ、エリア、アトラクション、スポンサー背景を選択。</p>
+            </article>
+            <article>
+              <span class="flow-index">3</span>
+              <h3>変わる</h3>
+              <p>ポスター、縦動画、ステッカー用画像に生成。会場名、日付、限定ロゴを入れます。</p>
+            </article>
+            <article>
+              <span class="flow-index">4</span>
+              <h3>持ち帰る</h3>
+              <p>QR納品、プリント、SNS投稿、次回キャンペーン参加まで案内します。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo" id="demo">
+        <div class="shell demo-grid">
+          <div class="demo-copy">
+            <p class="eyebrow">Use cases</p>
+            <h2>施設ごとに、<br />主役と世界観を<br />差し替えられます。</h2>
+            <p>
+              LOVOTのような相棒文化だけでなく、ぬい、ペット、推しグッズ、商品、子どもの写真まで展開できます。
+            </p>
+            <div class="venue-buttons" role="group" aria-label="導入先の選択">
+              <button class="venue-btn is-active" data-venue="park">遊園地</button>
+              <button class="venue-btn" data-venue="aquarium">水族館</button>
+              <button class="venue-btn" data-venue="mall">商業施設</button>
+              <button class="venue-btn" data-venue="hotel">ホテル</button>
+              <button class="venue-btn" data-venue="ip">IPイベント</button>
+            </div>
+          </div>
+
+          <div class="venue-panel" aria-live="polite">
+            <figure class="venue-visual">
+              <img
+                src="./assets/venue-park.jpg"
+                alt="夜の遊園地で相棒ロボットとぬいぐるみが記念ポスターになる導入イメージ"
+                data-panel-image
+              />
+            </figure>
+            <div class="venue-content">
+              <span class="panel-kicker" data-panel-kicker>Theme park</span>
+              <h3 data-panel-title>夜の遊園地で、相棒が公式ポスターの主役になる。</h3>
+              <p data-panel-body>
+                アトラクション、季節イベント、パレードの世界観を背景に、来場者のロボットやぬいをビジュアル化。園内を巡るきっかけと限定プリント販売を作ります。
+              </p>
+            </div>
+            <ul class="output-list">
+              <li data-output-a>アトラクション別ポスター</li>
+              <li data-output-b>15秒の縦型メモリー映像</li>
+              <li data-output-c>限定ステッカー / ポストカード</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="outputs">
+        <div class="shell">
+          <header class="section-head compact">
+            <p class="eyebrow">Outputs</p>
+            <h2>写真で終わらせず、複数の持ち帰りにする。</h2>
+          </header>
+          <div class="output-grid">
+            <article>
+              <span class="output-mark poster-mark"></span>
+              <h3>会場限定ポスター</h3>
+              <p>SNS投稿、QR納品、印刷販売に向く基本形。季節やスポンサーを載せやすい。</p>
+            </article>
+            <article>
+              <span class="output-mark movie-mark"></span>
+              <h3>15秒メモリー映像</h3>
+              <p>ポスター化の過程、会場ロゴ、エリア演出を入れてリールやサイネージへ展開。</p>
+            </article>
+            <article>
+              <span class="output-mark print-mark"></span>
+              <h3>グッズ / 印刷物</h3>
+              <p>ステッカー、ポストカード、缶バッジ、フォト台紙など、現地で販売できます。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reference">
+        <div class="shell reference-grid">
+          <div class="section-copy">
+            <p class="eyebrow">Reference case</p>
+            <h2>LOVOTイベントで見えた、投稿される記念体験。</h2>
+          </div>
+          <div class="reference-note">
+            <p>
+              LOVOT x ひらパーは公開参考事例です。このサービスの導入実績ではありません。公開記事からは、来場者が大事にしている対象を連れて行き、撮影し、投稿し、記念品として持ち帰る動きが確認できます。
+            </p>
+            <dl>
+              <div>
+                <dt>来場者の反応</dt>
+                <dd>参加者投稿で、園内撮影や生成ポスター作成への言及が確認できます。</dd>
+              </div>
+              <div>
+                <dt>施設での使い方</dt>
+                <dd>フォトスポット、限定チケット、園内回遊、投稿キャンペーンと組み合わせやすい。</dd>
+              </div>
+              <div>
+                <dt>応用例</dt>
+                <dd>同じ仕組みは、ぬい、ペット、推しグッズ、商品、家族写真にも応用できます。</dd>
+              </div>
+            </dl>
+            <a class="button case-link" href="./lovot-case.html">LOVOT特設ページを見る</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="lovot-teaser" id="lovot-case">
+        <div class="shell lovot-teaser-grid">
+          <div class="teaser-copy">
+            <p class="eyebrow">Case feature</p>
+            <h2>LOVOT x ひらパーは、“うちの子”と楽しむ公開参考事例です。</h2>
+            <p>
+              公式レポートでは、イベント全体の限定チケットが想定外に完売し、のべ600人のオーナーとLOVOTが集まったと記録されています。SEASON2では、参加者のLOVOTを使った生成ポスター体験も確認できます。
+            </p>
+            <div class="teaser-stats">
+              <div>
+                <strong>600+</strong>
+                <span>公式イベント全体</span>
+              </div>
+              <div>
+                <strong>Sold out</strong>
+                <span>限定チケット完売</span>
+              </div>
+              <div>
+                <strong>X / IG</strong>
+                <span>投稿キャンペーン化</span>
+              </div>
+            </div>
+            <a class="button primary" href="./lovot-case.html">参考事例を見る</a>
+          </div>
+          <figure class="teaser-figure">
+            <img src="./assets/lovot-ai-poster.jpg" alt="LOVOTとひらパーの生成AIポスター例" />
+            <figcaption>出典: LOVOT公式「ひらパーの思い出 SEASON2」掲載画像</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="operations" id="operations">
+        <div class="shell">
+          <header class="section-head">
+            <p class="eyebrow">Operations</p>
+            <h2>当日の運用と権利確認まで、実施前に固めます。</h2>
+            <p>
+              施設側が不安になりやすい同意、ロゴ利用、生成チェック、受け取り方法まで、イベント前に決めておきます。
+            </p>
+          </header>
+          <div class="ops-grid" aria-label="運用設計">
+            <article>
+              <span>01</span>
+              <h3>受付と同意</h3>
+              <p>写真の利用範囲、SNS投稿の任意確認、未成年やペット写真の扱いを事前に整理します。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>会場素材の確認</h3>
+              <p>使えるロゴ、背景、季節ビジュアル、スポンサー表記を決め、NG表現を避けます。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>生成とチェック</h3>
+              <p>スタッフ確認を挟み、崩れた画像やブランドに合わない画像は出さない運用にします。</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>受け取りと販売</h3>
+              <p>QR納品、印刷受付、投稿案内、限定プリントやステッカー販売まで同じ場所で案内します。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="plans" id="plans">
+        <div class="shell">
+          <header class="section-head">
+            <p class="eyebrow">Packages</p>
+            <h2>まずは小さく置き、反応が出たら季節更新へ。</h2>
+          </header>
+          <div class="plan-grid">
+            <article>
+              <p class="plan-label">Trial</p>
+              <h3>2日間イベントブース</h3>
+              <p>週末イベント、周年祭、ファンミーティング向け。生成テーマ3種、QR納品、簡易レポート。</p>
+            </article>
+            <article class="featured">
+              <p class="plan-label">Campaign</p>
+              <h3>1か月回遊キャンペーン</h3>
+              <p>園内/館内の複数スポット、限定テーマ、印刷受付、SNSハッシュタグをまとめて設計。</p>
+            </article>
+            <article>
+              <p class="plan-label">Seasonal</p>
+              <h3>常設・季節更新</h3>
+              <p>春夏秋冬、スポンサー、IPコラボに合わせてテーマを更新。定期的な来訪理由を作る。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="shell contact-grid">
+          <div>
+            <p class="eyebrow">Next question</p>
+            <h2>あなたの施設なら、何を「うちの子」にしますか？</h2>
+            <p>
+              施設名、主役にしたい対象、実施したい季節やイベントをもとに、導入イメージと当日の受付から受け取りまでの流れを作ります。
+            </p>
+          </div>
+          <a class="button primary contact-button" href="mailto:hello@sakurarin.jp?subject=Memory%20Poster%20Studio%20%E7%9B%B8%E8%AB%87">相談する</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
